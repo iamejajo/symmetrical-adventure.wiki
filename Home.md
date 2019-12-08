@@ -1,4 +1,6 @@
-![image](https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwjtscKfhafmAhXvzoUKHUjhDH0QjRx6BAgBEAQ&url=https%3A%2F%2Fwww.vox.com%2F2015%2F8%2F27%2F9214015%2Ftech-nerds-politics&psig=AOvVaw3tGA6fCBNdBIIywhDo48N_&ust=1575928474632642)
+
+![image](https://www.vox.com/2015/8/27/9214015/tech-nerds-politics)
+sa=i&source=images&cd=&ved=2ahUKEwjtscKfhafmAhXvzoUKHUjhDH0QjRx6BAgBEAQ&url=https%3A%2F%2Fwww.vox.com%2F2015%2F8%2F27%2F9214015%2Ftech-nerds-politics&psig=AOvVaw3tGA6fCBNdBIIywhDo48N_&ust=1575928474632642)
 Welcome to the symmetrical-adventure wiki!
 What is Lorem Ipsum?
 Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.
